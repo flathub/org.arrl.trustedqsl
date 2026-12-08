@@ -52,8 +52,8 @@
 	    "sources" : [
 		{
 		    "type" : "archive",
-        	    "url" : "https://www.rickmurphy.net/lotw/tqsl-2.8.7.tar.gz",
-        	    "sha256" : "666fa402794237c06d473ebb0fa4ec0642057682204a3a73386c40bec2ef82c7"
+        	    "url" : "https://www.rickmurphy.net/lotw/tqsl-2.8.8.tar.gz",
+        	    "sha256" : "e0151dac73a76222d1d4f13d48965950654a21179a40f5925b13403a48e7cb8a"
 	  	}
 	    ]
 	}
